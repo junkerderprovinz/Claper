@@ -4227,10 +4227,5 @@ msgstr ""
 
 #: lib/claper_web/live/event_live/manage_interaction_options_component.ex
 #, elixir-autogen, elixir-format
-msgid "Hide correct answers"
-msgstr "Masquer les bonnes réponses"
-
-#: lib/claper_web/live/event_live/manage_interaction_options_component.ex
-#, elixir-autogen, elixir-format
 msgid "Reveal correct answers"
 msgstr "Révéler les bonnes réponses"
